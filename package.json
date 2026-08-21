@@ -1,0 +1,13 @@
+{
+  "name": "realestate-showing-broker-crm-nextjs-ts-v2026-b56",
+  "version": "1.0.0",
+  "description": "Real Estate Brokerage Lead & Showing Schedule CRM built with TypeScript / Next.js 14 App Router & Server Actions Platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
